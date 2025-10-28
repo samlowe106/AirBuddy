@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "airbuddy"
+version = "0.1.0"
+description = ""
+authors = ["Samuel Lowe <samlowe106@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pyairtable = "^3.2.0"
+discord-py = "^2.6.4"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
